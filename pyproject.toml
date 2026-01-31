@@ -4,4 +4,15 @@ version = "0.1.0"
 description = "Plotly Data Viz for MTBL ETL Pipeline"
 readme = "README.md"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "pandas>=3.0.0",
+    "plotly>=6.5.2",
+    "requests>=2.32.5",
+]
+
+[dependency-groups]
+dev = [
+    "mypy>=1.19.1",
+    "pandas-stubs>=2.3.3.260113",
+    "types-requests>=2.32.4.20260107",
+]
