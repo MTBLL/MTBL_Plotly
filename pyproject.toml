@@ -1,7 +1,7 @@
 [project]
 name = "mtbl-plotly"
 version = "0.1.0"
-description = "Add your description here"
+description = "Plotly Data Viz for MTBL ETL Pipeline"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = []
